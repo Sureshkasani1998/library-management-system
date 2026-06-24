@@ -1,0 +1,33 @@
+body{
+    background:#f4f6f9;
+    font-family:Arial, sans-serif;
+}
+
+.card{
+    border:none;
+    box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+
+.login-box{
+    width:400px;
+    margin:80px auto;
+    background:#fff;
+    padding:30px;
+    border-radius:10px;
+    box-shadow:0 0 15px rgba(0,0,0,.1);
+}
+
+body{
+    background:#f4f6f9;
+}
+
+.card{
+    border:none;
+    border-radius:10px;
+}
+
+.card-header{
+    font-size:20px;
+    font-weight:bold;
+}
+
