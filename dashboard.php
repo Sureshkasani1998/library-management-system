@@ -68,8 +68,10 @@ a{
         <a href="logout.php" class="btn btn-danger">
             Logout
         </a>
-    </div>
-
+    <a href="change-password.php" class="btn btn-warning">
+    Change Password
+</a>
+</div>
     <h1 class="text-center mb-3">
         Library Management Dashboard
     </h1>
