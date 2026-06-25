@@ -85,6 +85,8 @@ if(isset($_POST['login']))
     <a href="register.php">
         Create New Account
     </a>
+    <br>
+    <a href="forgot-password.php">Forgot Password?</a>
 </div>
 
 

@@ -23,11 +23,8 @@ if(isset($_GET['search']))
 
     $result = mysqli_query($conn, $sql);
 }
-
 include 'header.php';
-
 ?>
-
 <div class="card shadow">
 <div class="card-header bg-primary text-white">
     <h4 class="mb-0">Search Books</h4>
@@ -139,7 +136,6 @@ include 'header.php';
     </div>
 
 </div>
-```
 
 </div>
 
